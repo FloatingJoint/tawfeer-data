@@ -1,16 +1,16 @@
 {
- "finishedAt": "2026-12-02 12:09:38",
- "durationMinutes": 9.9,
+ "finishedAt": "2026-12-03 16:31:26",
+ "durationMinutes": 10.0,
  "subcategoriesFound": 128,
- "products": 11555,
- "freshProducts": 11541,
- "carriedForward": 14,
+ "products": 11556,
+ "freshProducts": 11544,
+ "carriedForward": 12,
  "carriedSubcategories": [
-  "Fruit & Veg > Herbs & Leafy Greens (+13, had 49, got 38)",
-  "Disposables > Gloves (+1, had 15, got 10)"
+  "Bakery > Buns & Rolls (+7, had 24, got 17)",
+  "Poultry, Meat & Seafood > Chicken & Poultry (+5, had 20, got 15)"
  ],
  "onSale": 0,
- "withBarcode": 11220,
+ "withBarcode": 11230,
  "stillMissing": [],
  "saved": true
 }
