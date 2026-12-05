@@ -1,17 +1,13 @@
 {
- "finishedAt": "2026-12-04 22:53:24",
- "durationMinutes": 10.2,
- "subcategoriesFound": 128,
- "products": 11520,
- "freshProducts": 11513,
- "carriedForward": 7,
- "carriedSubcategories": [
-  "Bakery > Buns & Rolls (+7, had 24, got 17)"
- ],
+ "finishedAt": "2026-12-05 22:24:17",
+ "durationMinutes": 9.5,
+ "subcategoriesFound": 127,
+ "products": 11503,
+ "freshProducts": 11503,
+ "carriedForward": 0,
+ "carriedSubcategories": [],
  "onSale": 0,
- "withBarcode": 11195,
- "stillMissing": [
-  "Ready To Eat > Snacks & Desserts"
- ],
+ "withBarcode": 11163,
+ "stillMissing": [],
  "saved": true
 }
