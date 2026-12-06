@@ -1,13 +1,15 @@
 {
- "finishedAt": "2026-12-05 22:24:17",
- "durationMinutes": 9.5,
+ "finishedAt": "2026-12-06 22:25:14",
+ "durationMinutes": 9.4,
  "subcategoriesFound": 127,
- "products": 11503,
- "freshProducts": 11503,
- "carriedForward": 0,
- "carriedSubcategories": [],
+ "products": 11485,
+ "freshProducts": 11469,
+ "carriedForward": 16,
+ "carriedSubcategories": [
+  "Fruit & Veg > Herbs & Leafy Greens (+16, had 48, got 35)"
+ ],
  "onSale": 0,
- "withBarcode": 11163,
+ "withBarcode": 11143,
  "stillMissing": [],
  "saved": true
 }
