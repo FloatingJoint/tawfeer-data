@@ -1,16 +1,17 @@
 {
- "finishedAt": "2026-12-08 03:40:13",
- "durationMinutes": 9.6,
- "subcategoriesFound": 127,
- "products": 11493,
- "freshProducts": 11482,
- "carriedForward": 11,
+ "finishedAt": "2026-12-09 01:32:53",
+ "durationMinutes": 9.5,
+ "subcategoriesFound": 126,
+ "products": 11364,
+ "freshProducts": 11325,
+ "carriedForward": 39,
  "carriedSubcategories": [
-  "Bakery > Toast (+6, had 18, got 12)",
-  "Bakery > Buns & Rolls (+5, had 22, got 17)"
+  "Fruit & Veg > Fresh Vegetables (+24, had 86, got 64)",
+  "Bakery > Toast (+7, had 18, got 11)",
+  "Bakery > Buns & Rolls (+8, had 22, got 14)"
  ],
  "onSale": 0,
- "withBarcode": 11156,
+ "withBarcode": 11025,
  "stillMissing": [],
  "saved": true
 }
