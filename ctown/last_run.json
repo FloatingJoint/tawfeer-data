@@ -1,17 +1,18 @@
 {
- "finishedAt": "2026-12-09 01:32:53",
- "durationMinutes": 9.5,
+ "finishedAt": "2026-12-10 04:38:45",
+ "durationMinutes": 9.0,
  "subcategoriesFound": 126,
- "products": 11364,
- "freshProducts": 11325,
- "carriedForward": 39,
+ "products": 11593,
+ "freshProducts": 11581,
+ "carriedForward": 12,
  "carriedSubcategories": [
-  "Fruit & Veg > Fresh Vegetables (+24, had 86, got 64)",
-  "Bakery > Toast (+7, had 18, got 11)",
-  "Bakery > Buns & Rolls (+8, had 22, got 14)"
+  "Bakery > Toast (+1, had 18, got 14)",
+  "Bakery > Buns & Rolls (+4, had 22, got 13)",
+  "Poultry, Meat & Seafood > Lamb & Goat (+3, had 11, got 8)",
+  "Ready To Eat > Sandwiches & Wraps (+4, had 13, got 9)"
  ],
  "onSale": 0,
- "withBarcode": 11025,
+ "withBarcode": 11250,
  "stillMissing": [],
  "saved": true
 }
